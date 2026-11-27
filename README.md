@@ -1,4 +1,12 @@
-# Append Editor for Standard Notes
+# Append Editor Rich for Standard Notes
+
+This is the [Luxciax fork](https://github.com/Luxciax/append-editor), based on Theodore Chu's Append Editor. The current source and extension descriptor are version **2.0.5**.
+
+The rich editor is implemented in `src/components/DynamicEditor.tsx` using Tiptap; Markdown remains the storage format. The fork includes mobile layout, tables, math, callouts and embeds. `public/ext.json` defines the fork's extension identifier, hosting URL and release download URL. Keep those values aligned when preparing a release; source changes alone do not update a hosted editor.
+
+## Original upstream documentation
+
+The documentation below describes the original Append Editor, including its upstream badges and installation links. Use this fork's `public/ext.json` for its current distribution metadata.
 
 <div align="center">
 
